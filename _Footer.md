@@ -1,0 +1,1 @@
+(c) 2015-2022 [Research Institute for World Grid Squares](https://www.fttsus.org/worldgrids/)
