@@ -14,3 +14,13 @@ Prof. Dr. Aki-Hiro Sato (akihiro＠fttsus.org) (c) Research Institute for World 
 
 ***
 
+## サポート状態
+
+* R (Version 1.81 : Released on 12 December 2022) ![R](https://www.fttsus.org/worldgrids/wp-content/uploads/2026/05/R194x150.png)
+* JavaScript (Version 1.75 : Released on 13 April 2022) ![JavaScript](https://www.fttsus.jp/worldgrids/wp-content/uploads/2016/12/js-150x150.png)
+* PHP (Version 1.75 : Released on 13 April 2022) ![PHP](https://www.fttsus.jp/worldgrids/wp-content/uploads/2016/12/php-150x150.png)
+* Python (Version 1.8 : Released on 12 December 2022) ![Python](https://www.fttsus.jp/worldgrids/wp-content/uploads/2016/12/opengraph-icon-200x200-1-150x150.png)
+* Java (Version 1.7 : Released on 13 April 2025) ![Java](https://www.fttsus.jp/worldgrids/wp-content/uploads/2019/01/java_mini.png)
+* Julia (Imported from R Version 1.81: Released on 03 May 2026) ![Julia](https://www.fttsus.org/worldgrids/wp-content/uploads/2026/05/Julia_logo.png)
+* C (Imported from R Version 1.81: Released on 03 May 2026) ![C](https://www.fttsus.org/worldgrids/wp-content/uploads/2026/05/C_logo150x150.png)
+
